@@ -1,0 +1,27 @@
+# Large count matrices
+**/*_Raw_Counts.csv
+**/*_Normalized_Counts.csv
+
+# Large all-gene result tables
+**/*_All_Genes*.csv
+
+# R files
+*.RData
+*.rds
+*.Rhistory
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
