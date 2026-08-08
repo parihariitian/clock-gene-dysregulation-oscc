@@ -1,0 +1,125 @@
+barcode,Condition,Site_Label,Primary_Site_Group,tissue_or_organ_of_origin,primary_site,sample_type,Sample_Alias
+TCGA-CN-4737-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_2
+TCGA-CQ-6229-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_4
+TCGA-CV-6951-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_7
+TCGA-CV-6433-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_8
+TCGA-CR-7394-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_9
+TCGA-CQ-7072-01A-21R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_10
+TCGA-IQ-A61E-01A-22R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_11
+TCGA-CQ-A4CE-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_15
+TCGA-CQ-6222-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_16
+TCGA-CV-6939-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_17
+TCGA-CV-6939-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_2
+TCGA-C9-A480-01A-12R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_18
+TCGA-CR-7382-01A-11R-2132-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_19
+TCGA-D6-6823-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_21
+TCGA-IQ-A61J-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_23
+TCGA-CV-A6K0-01B-21R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_24
+TCGA-DQ-7592-01A-11R-2081-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_25
+TCGA-CQ-6224-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_26
+TCGA-CV-6959-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_5
+TCGA-MT-A67A-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_32
+TCGA-CR-7392-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_36
+TCGA-CV-7103-01A-21R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_38
+TCGA-BA-A6DG-01A-21R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_39
+TCGA-CR-6488-01A-12R-2081-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_40
+TCGA-D6-A4ZB-01A-11R-A24Z-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_41
+TCGA-CV-7238-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_6
+TCGA-BB-7863-01A-11R-2232-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_44
+TCGA-CV-7243-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_46
+TCGA-CQ-5329-01A-01R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_49
+TCGA-CV-5977-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_50
+TCGA-CV-A45P-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_53
+TCGA-CV-5976-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_54
+TCGA-CV-6003-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_60
+TCGA-CV-6961-01A-21R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_61
+TCGA-QK-A652-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_62
+TCGA-CV-6934-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_8
+TCGA-CN-5367-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_64
+TCGA-CR-7390-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_65
+TCGA-CV-6952-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_66
+TCGA-CV-A45T-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_67
+TCGA-F7-A61S-01A-11R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_69
+TCGA-CV-5973-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_72
+TCGA-HD-A6HZ-11A-11R-A31N-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_9
+TCGA-IQ-A61H-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_74
+TCGA-CN-A642-01A-12R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_77
+TCGA-KU-A6H8-01A-21R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_78
+TCGA-CQ-5330-01A-01R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_79
+TCGA-BA-4074-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_80
+TCGA-CR-6493-01A-11R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_82
+TCGA-CV-7255-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_87
+TCGA-QK-AA3K-01A-11R-A39I-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_88
+TCGA-CN-4733-01A-02R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_95
+TCGA-BA-7269-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_97
+TCGA-CQ-5327-01A-01R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_98
+TCGA-CV-7180-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_100
+TCGA-C9-A47Z-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_101
+TCGA-CR-7401-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_102
+TCGA-CQ-5333-01A-01R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_106
+TCGA-CV-7438-11A-01R-2132-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_12
+TCGA-CV-6945-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_109
+TCGA-UF-A7JS-01A-11R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_111
+TCGA-CV-5979-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_114
+TCGA-CN-6017-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_115
+TCGA-CQ-7065-01A-11R-2081-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_116
+TCGA-CV-6933-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_117
+TCGA-F7-A50G-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_119
+TCGA-F7-A61W-01A-11R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_121
+TCGA-CV-A45R-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_122
+TCGA-D6-6515-01A-21R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_123
+TCGA-DQ-5630-01A-01R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_124
+TCGA-HD-A6HZ-01A-12R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_125
+TCGA-CR-7397-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_126
+TCGA-CV-A6JU-01A-11R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_131
+TCGA-CV-7104-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_132
+TCGA-BA-5557-01A-01R-1514-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_136
+TCGA-D6-8569-01A-11R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_140
+TCGA-BA-4075-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_141
+TCGA-BA-A6DE-01A-22R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_142
+TCGA-CR-7393-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_144
+TCGA-CN-6016-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_145
+TCGA-CV-6933-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_15
+TCGA-MT-A51X-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_150
+TCGA-CV-7236-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_151
+TCGA-CV-6961-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_16
+TCGA-CV-6934-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_157
+TCGA-CV-6441-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_159
+TCGA-CV-A465-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_165
+TCGA-CR-7391-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_166
+TCGA-CV-6941-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_176
+TCGA-CV-6959-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_177
+TCGA-CN-6019-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_179
+TCGA-UP-A6WW-01A-12R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_185
+TCGA-CV-7446-01A-11R-2232-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_189
+TCGA-BA-6873-01A-11R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_193
+TCGA-HD-8634-01A-11R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_202
+TCGA-CV-7255-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_21
+TCGA-CQ-7063-01A-11R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_206
+TCGA-F7-A50J-01A-21R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_213
+TCGA-DQ-5631-01A-01R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_215
+TCGA-CV-7103-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_23
+TCGA-CV-A6JT-01A-11R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_218
+TCGA-WA-A7H4-01A-21R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_219
+TCGA-CV-7238-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_220
+TCGA-IQ-A6SG-01A-12R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_223
+TCGA-D6-6825-01A-21R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_225
+TCGA-IQ-A6SH-01A-12R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_227
+TCGA-CV-7438-01A-21R-2132-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_229
+TCGA-CV-5971-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_231
+TCGA-CV-5970-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_233
+TCGA-KU-A66T-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_235
+TCGA-CN-4725-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_240
+TCGA-CV-6954-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_242
+TCGA-CR-7372-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_244
+TCGA-CN-4742-01A-02R-1514-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_245
+TCGA-D6-A4Z9-01A-11R-A24Z-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_252
+TCGA-CQ-6218-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_258
+TCGA-MT-A51W-01A-21R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_260
+TCGA-4P-AA8J-01A-11R-A39I-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_261
+TCGA-CV-6436-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_262
+TCGA-P3-A5QA-01A-11R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_263
+TCGA-CV-6956-01A-21R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_265
+TCGA-CV-6956-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,Normal_27
+TCGA-CV-6953-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_272
+TCGA-DQ-5624-01A-01R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,Tumor_275

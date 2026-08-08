@@ -1,0 +1,3 @@
+"Sample_ID","GEO_ID","Tissue_Site","Diagnosis","Patient_ID","Tissue","Condition","Age","Gender","Smoking","Dataset","Primary_Site_Group"
+"OSCC_7-N","GSM5593759","Palatal mucosa to maxilla","HPV-negative Oral Squamous Cell Carcinoma","OSCC_7","oral mucosa","Normal","49","Male","Yes","GSE184616","Palate"
+"OSCC_7-P","GSM5593760","Palatal mucosa to maxilla","Oral Squamous Cell Carcinoma","OSCC_7","fresh frozen OSCC","Tumor","49","Male","Yes","GSE184616","Palate"

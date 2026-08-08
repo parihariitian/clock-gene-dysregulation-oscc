@@ -1,0 +1,3 @@
+"Sample_ID","GEO_ID","Tissue_Site","Diagnosis","Patient_ID","Tissue","Condition","Age","Gender","Smoking","Dataset","Primary_Site_Group"
+"OSCC_3-N","GSM5593751","Gingivolingual sulcus","HPV-negative Oral Squamous Cell Carcinoma","OSCC_3","oral mucosa","Normal","45","Male","Yes","GSE184616","Gum"
+"OSCC_3-P","GSM5593752","Gingivolingual sulcus","HPV-negative Oral Squamous Cell Carcinoma","OSCC_3","fresh frozen OSCC","Tumor","45","Male","Yes","GSE184616","Gum"

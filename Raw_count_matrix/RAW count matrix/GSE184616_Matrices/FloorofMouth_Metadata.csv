@@ -1,0 +1,5 @@
+"Sample_ID","GEO_ID","Tissue_Site","Diagnosis","Patient_ID","Tissue","Condition","Age","Gender","Smoking","Dataset","Primary_Site_Group"
+"OSCC_4-N","GSM5593753","Floor of mouth","HPV-negative Oral Squamous Cell Carcinoma","OSCC_4","oral mucosa","Normal","48","Male","Yes","GSE184616","Floor_of_Mouth"
+"OSCC_4-P","GSM5593754","Floor of mouth","HPV-negative Oral Squamous Cell Carcinoma","OSCC_4","fresh frozen OSCC","Tumor","48","Male","Yes","GSE184616","Floor_of_Mouth"
+"OSCC_11-N","GSM5593767","Floor of mouth","HPV-negative Oral Squamous Cell Carcinoma","OSCC_11","oral mucosa","Normal","50","Female","No","GSE184616","Floor_of_Mouth"
+"OSCC_11-P","GSM5593768","Floor of mouth","HPV-negative Oral Squamous Cell Carcinoma","OSCC_11","fresh frozen OSCC","Tumor","50","Female","No","GSE184616","Floor_of_Mouth"

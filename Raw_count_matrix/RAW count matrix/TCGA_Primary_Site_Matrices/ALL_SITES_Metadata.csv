@@ -1,0 +1,305 @@
+barcode,Condition,Site_Label,Primary_Site_Group,tissue_or_organ_of_origin,primary_site,sample_type,,Sample_Alias
+TCGA-CV-7183-11A-01R-2016-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_1
+TCGA-CV-6939-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_2
+TCGA-CV-7423-11A-01R-2081-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_3
+TCGA-CV-7425-11A-01R-2081-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_4
+TCGA-CV-6959-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_5
+TCGA-CV-7238-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_6
+TCGA-CV-7252-11A-01R-2016-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_7
+TCGA-CV-6934-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_8
+TCGA-HD-A6HZ-11A-11R-A31N-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_9
+TCGA-HD-A6I0-11A-11R-A31N-07,Normal,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Solid Tissue Normal,,normal_10
+TCGA-CV-6936-11A-01R-1915-07,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Solid Tissue Normal,,normal_11
+TCGA-CV-7438-11A-01R-2132-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_12
+TCGA-CV-7178-11A-01R-2016-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_13
+TCGA-CV-6955-11A-01R-2016-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_14
+TCGA-CV-6933-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_15
+TCGA-CV-6961-11A-01R-1915-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_16
+TCGA-CV-7434-11A-01R-2132-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_17
+TCGA-CV-7432-11A-01R-2132-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_18
+TCGA-WA-A7GZ-11A-11R-A34R-07,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Solid Tissue Normal,,normal_19
+TCGA-CV-7416-11A-01R-2081-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_20
+TCGA-CV-7255-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_21
+TCGA-CV-6938-11A-01R-1915-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_22
+TCGA-CV-7103-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_23
+TCGA-CV-7091-11A-01R-2016-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_24
+TCGA-CV-6960-11A-01R-2016-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_25
+TCGA-CV-7235-11A-01R-2016-07,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Solid Tissue Normal,,normal_26
+TCGA-CV-6956-11A-01R-2016-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Solid Tissue Normal,,normal_27
+TCGA-CV-7097-11A-01R-2016-07,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Solid Tissue Normal,,normal_28
+TCGA-IQ-7631-01A-11R-2081-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_1
+TCGA-CN-4737-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_2
+TCGA-CV-5966-01A-11R-1686-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_3
+TCGA-CQ-6229-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_4
+TCGA-CV-A45Q-01A-11R-A24H-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_5
+TCGA-UF-A7JD-01A-11R-A34R-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_6
+TCGA-CV-6951-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_7
+TCGA-CV-6433-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_8
+TCGA-CR-7394-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_9
+TCGA-CQ-7072-01A-21R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_10
+TCGA-IQ-A61E-01A-22R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_11
+TCGA-CV-7095-01A-21R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_12
+TCGA-CQ-5331-01A-02R-1873-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_13
+TCGA-CR-7379-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_14
+TCGA-CQ-A4CE-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_15
+TCGA-CQ-6222-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_16
+TCGA-CV-6939-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_17
+TCGA-C9-A480-01A-12R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_18
+TCGA-CR-7382-01A-11R-2132-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_19
+TCGA-D6-A6EN-01A-11R-A31N-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_20
+TCGA-D6-6823-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_21
+TCGA-CV-7425-01A-11R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_22
+TCGA-IQ-A61J-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_23
+TCGA-CV-A6K0-01B-21R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_24
+TCGA-DQ-7592-01A-11R-2081-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_25
+TCGA-CQ-6224-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_26
+TCGA-CQ-5326-01A-01R-1873-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_27
+TCGA-CQ-6228-01A-11R-1915-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_28
+TCGA-CN-4740-01A-01R-1436-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_29
+TCGA-D6-6516-01A-11R-1873-07,Tumor,"Lip, NOS",Lip,"Lip, NOS",Lip,Primary Tumor,,tumor_30
+TCGA-CQ-A4CG-01A-11R-A266-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_31
+TCGA-MT-A67A-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_32
+TCGA-H7-7774-01A-21R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_33
+TCGA-CN-5373-01A-01R-1436-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_34
+TCGA-P3-A6T4-01A-11R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_35
+TCGA-CR-7392-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_36
+TCGA-BB-4224-01A-01R-1436-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_37
+TCGA-CV-7103-01A-21R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_38
+TCGA-BA-A6DG-01A-21R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_39
+TCGA-CR-6488-01A-12R-2081-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_40
+TCGA-D6-A4ZB-01A-11R-A24Z-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_41
+TCGA-CV-5436-01A-01R-1514-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_42
+TCGA-CN-4728-01A-01R-1436-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_43
+TCGA-BB-7863-01A-11R-2232-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_44
+TCGA-HD-A4C1-01A-11R-A24H-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_45
+TCGA-CV-7243-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_46
+TCGA-BA-5558-01A-01R-1514-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_47
+TCGA-CQ-5332-01A-01R-1686-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_48
+TCGA-CQ-5329-01A-01R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_49
+TCGA-CV-5977-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_50
+TCGA-CV-A6JY-01A-11R-A31N-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_51
+TCGA-CN-5364-01A-01R-1436-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_52
+TCGA-CV-A45P-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_53
+TCGA-CV-5976-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_54
+TCGA-CR-7373-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_55
+TCGA-UF-A71A-01A-22R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_56
+TCGA-QK-A6II-01A-11R-A31N-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_57
+TCGA-BA-6872-01A-11R-1873-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_58
+TCGA-CV-5442-01A-01R-1514-07,Tumor,Hard palate,Palate,Hard palate,Lip,Primary Tumor,,tumor_59
+TCGA-CV-6003-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_60
+TCGA-CV-6961-01A-21R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_61
+TCGA-QK-A652-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_62
+TCGA-DQ-5625-01A-01R-1873-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_63
+TCGA-CN-5367-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_64
+TCGA-CR-7390-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_65
+TCGA-CV-6952-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_66
+TCGA-CV-A45T-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_67
+TCGA-QK-A8Z9-01B-11R-A39I-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_68
+TCGA-F7-A61S-01A-11R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_69
+TCGA-CV-6940-01A-11R-1915-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_70
+TCGA-P3-A6T8-01A-11R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_71
+TCGA-CV-5973-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_72
+TCGA-CV-7100-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_73
+TCGA-IQ-A61H-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_74
+TCGA-CQ-6220-01A-11R-1915-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_75
+TCGA-CV-7263-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_76
+TCGA-CN-A642-01A-12R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_77
+TCGA-KU-A6H8-01A-21R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_78
+TCGA-CQ-5330-01A-01R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_79
+TCGA-BA-4074-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_80
+TCGA-CR-7376-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_81
+TCGA-CR-6493-01A-11R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_82
+TCGA-CV-7568-01A-11R-2232-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_83
+TCGA-DQ-7588-01A-11R-2081-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_84
+TCGA-CQ-7068-01A-11R-2081-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_85
+TCGA-CQ-5323-01A-01R-1686-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_86
+TCGA-CV-7255-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_87
+TCGA-QK-AA3K-01A-11R-A39I-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_88
+TCGA-HD-A6I0-01A-11R-A31N-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_89
+TCGA-CV-6955-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_90
+TCGA-BA-A6D8-01A-31R-A31N-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_91
+TCGA-CN-6011-01A-11R-1686-07,Tumor,"Gum, NOS",Gum,"Gum, NOS",Lip,Primary Tumor,,tumor_92
+TCGA-CV-A45O-01A-21R-A24H-07,Tumor,"Gum, NOS",Gum,"Gum, NOS",Lip,Primary Tumor,,tumor_93
+TCGA-CV-6936-01A-11R-1915-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_94
+TCGA-CN-4733-01A-02R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_95
+TCGA-UF-A71B-01A-12R-A34R-07,Tumor,"Gum, NOS",Gum,"Gum, NOS",Lip,Primary Tumor,,tumor_96
+TCGA-BA-7269-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_97
+TCGA-CQ-5327-01A-01R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_98
+TCGA-CV-7099-01A-41R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_99
+TCGA-CV-7180-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_100
+TCGA-C9-A47Z-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_101
+TCGA-CR-7401-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_102
+TCGA-CV-7090-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_103
+TCGA-CQ-7071-01A-12R-A30B-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_104
+TCGA-CQ-7069-01A-11R-2403-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_105
+TCGA-CQ-5333-01A-01R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_106
+TCGA-UF-A71E-01A-31R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_107
+TCGA-CV-A6JN-01A-11R-A31N-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_108
+TCGA-CV-6945-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_109
+TCGA-CX-A4AQ-01A-11R-A24Z-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_110
+TCGA-UF-A7JS-01A-11R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_111
+TCGA-CR-7367-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_112
+TCGA-CQ-5334-01A-01R-1686-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_113
+TCGA-CV-5979-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_114
+TCGA-CN-6017-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_115
+TCGA-CQ-7065-01A-11R-2081-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_116
+TCGA-CV-6933-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_117
+TCGA-CR-7369-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_118
+TCGA-F7-A50G-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_119
+TCGA-T2-A6WX-01A-12R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_120
+TCGA-F7-A61W-01A-11R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_121
+TCGA-CV-A45R-01A-11R-A24H-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_122
+TCGA-D6-6515-01A-21R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_123
+TCGA-DQ-5630-01A-01R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_124
+TCGA-HD-A6HZ-01A-12R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_125
+TCGA-CR-7397-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_126
+TCGA-P3-A6T2-01A-11R-A34R-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_127
+TCGA-HD-7917-01A-11R-2232-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_128
+TCGA-CV-7409-01A-31R-2232-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_129
+TCGA-CR-7365-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_130
+TCGA-CV-A6JU-01A-11R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_131
+TCGA-CV-7104-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_132
+TCGA-RS-A6TO-01A-32R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_133
+TCGA-CN-5358-01A-01R-1514-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_134
+TCGA-CQ-7067-01A-11R-2232-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_135
+TCGA-BA-5557-01A-01R-1514-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_136
+TCGA-CQ-6223-01A-11R-1915-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_137
+TCGA-CV-A45X-01A-21R-A24Z-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_138
+TCGA-UF-A7JA-01A-12R-A34R-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_139
+TCGA-D6-8569-01A-11R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_140
+TCGA-BA-4075-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_141
+TCGA-BA-A6DE-01A-22R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_142
+TCGA-CR-6484-01A-11R-1873-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_143
+TCGA-CR-7393-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_144
+TCGA-CN-6016-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_145
+TCGA-CV-7091-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_146
+TCGA-CV-6960-01A-41R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_147
+TCGA-CN-4730-01A-01R-1436-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_148
+TCGA-BB-8601-01A-11R-2403-07,Tumor,"Lip, NOS",Lip,"Lip, NOS",Lip,Primary Tumor,,tumor_149
+TCGA-MT-A51X-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_150
+TCGA-CV-7236-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_151
+TCGA-CN-6995-01A-31R-2016-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_152
+TCGA-CQ-5325-01A-01R-1686-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_153
+TCGA-CV-A6JD-01A-11R-A31N-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_154
+TCGA-F7-A624-01A-22R-A30B-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_155
+TCGA-CR-7380-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_156
+TCGA-CV-6934-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_157
+TCGA-CN-4731-01A-01R-1436-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_158
+TCGA-CV-6441-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_159
+TCGA-CQ-A4C6-01A-11R-A24Z-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_160
+TCGA-CV-7434-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_161
+TCGA-CN-6994-01A-11R-1915-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_162
+TCGA-CQ-A4C9-01A-11R-A24Z-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_163
+TCGA-T2-A6X2-01A-12R-A34R-07,Tumor,"Gum, NOS",Gum,"Gum, NOS",Lip,Primary Tumor,,tumor_164
+TCGA-CV-A465-01A-11R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_165
+TCGA-CR-7391-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_166
+TCGA-BB-7872-01A-11R-2232-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_167
+TCGA-CQ-5324-01A-01R-1686-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_168
+TCGA-CV-7178-01A-21R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_169
+TCGA-CV-7413-01A-11R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_170
+TCGA-CV-7183-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_171
+TCGA-CN-A63V-01A-11R-A466-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_172
+TCGA-CN-5369-01A-01R-1436-07,Tumor,Hard palate,Palate,Hard palate,Lip,Primary Tumor,,tumor_173
+TCGA-P3-A6T0-01A-12R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_174
+TCGA-CV-A6JE-01A-11R-A31N-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_175
+TCGA-CV-6941-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_176
+TCGA-CV-6959-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_177
+TCGA-CV-7432-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_178
+TCGA-CN-6019-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_179
+TCGA-H7-8501-01A-11R-2403-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_180
+TCGA-D6-A6EM-01A-21R-A31N-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_181
+TCGA-CV-6937-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_182
+TCGA-CV-7423-01A-11R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_183
+TCGA-CR-7377-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_184
+TCGA-UP-A6WW-01A-12R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_185
+TCGA-WA-A7GZ-01A-11R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_186
+TCGA-CV-A463-01A-11R-A266-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_187
+TCGA-CN-4734-01A-01R-1436-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_188
+TCGA-CV-7446-01A-11R-2232-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_189
+TCGA-IQ-A61G-01A-11R-A30B-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_190
+TCGA-BA-5149-01A-01R-1514-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_191
+TCGA-QK-A6IJ-01A-11R-A31N-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_192
+TCGA-BA-6873-01A-11R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_193
+TCGA-CN-5359-01A-01R-1436-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_194
+TCGA-HD-A633-01A-11R-A28V-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_195
+TCGA-QK-A6IH-01A-11R-A31N-07,Tumor,"Gum, NOS",Gum,"Gum, NOS",Lip,Primary Tumor,,tumor_196
+TCGA-CV-7414-01A-11R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_197
+TCGA-CQ-A4C7-01A-11R-A24Z-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_198
+TCGA-CV-7416-01A-11R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_199
+TCGA-CQ-6225-01A-11R-1915-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_200
+TCGA-CX-7219-01A-11R-2016-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_201
+TCGA-HD-8634-01A-11R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_202
+TCGA-CV-7435-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_203
+TCGA-CV-6938-01A-11R-1915-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_204
+TCGA-CR-7368-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_205
+TCGA-CQ-7063-01A-11R-2403-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_206
+TCGA-D6-A6EO-01A-11R-A31N-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_207
+TCGA-CR-6492-01A-12R-2081-07,Tumor,Hard palate,Palate,Hard palate,Lip,Primary Tumor,,tumor_208
+TCGA-BB-A5HZ-01A-21R-A28V-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_209
+TCGA-CN-4729-01A-01R-1436-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_210
+TCGA-CV-7253-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_211
+TCGA-T3-A92N-01A-11R-A39I-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_212
+TCGA-F7-A50J-01A-21R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_213
+TCGA-CV-6948-01A-11R-1915-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_214
+TCGA-DQ-5631-01A-01R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_215
+TCGA-CV-7407-01A-11R-2081-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_216
+TCGA-UF-A719-01A-12R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_217
+TCGA-CV-A6JT-01A-11R-A31N-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_218
+TCGA-WA-A7H4-01A-21R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_219
+TCGA-CV-7238-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_220
+TCGA-UF-A7JO-01A-11R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_221
+TCGA-CV-7254-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_222
+TCGA-IQ-A6SG-01A-12R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_223
+TCGA-BA-5556-01A-01R-1514-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_224
+TCGA-D6-6825-01A-21R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_225
+TCGA-P3-A6T6-01A-11R-A34R-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_226
+TCGA-IQ-A6SH-01A-12R-A34R-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_227
+TCGA-BA-5152-01A-02R-1873-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_228
+TCGA-CV-7438-01A-21R-2132-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_229
+TCGA-MT-A67D-01A-31R-A30B-07,Tumor,Anterior floor of mouth,Floor_of_Mouth,Anterior floor of mouth,Lip,Primary Tumor,,tumor_230
+TCGA-CV-5971-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_231
+TCGA-CV-A468-01A-11R-A266-07,Tumor,"Lip, NOS",Lip,"Lip, NOS",Lip,Primary Tumor,,tumor_232
+TCGA-CV-5970-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_233
+TCGA-CV-7252-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_234
+TCGA-KU-A66T-01A-11R-A30B-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_235
+TCGA-CV-6942-01A-21R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_236
+TCGA-QK-A8Z7-01A-11R-A39I-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_237
+TCGA-CV-7235-01A-11R-2016-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_238
+TCGA-HD-7832-01A-11R-2132-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_239
+TCGA-CN-4725-01A-01R-1436-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_240
+TCGA-D6-6827-01A-11R-1915-07,Tumor,"Lip, NOS",Lip,"Lip, NOS",Lip,Primary Tumor,,tumor_241
+TCGA-CV-6954-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_242
+TCGA-P3-A5QF-01A-11R-A28V-07,Tumor,Upper Gum,Gum,Upper Gum,Lip,Primary Tumor,,tumor_243
+TCGA-CR-7372-01A-11R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_244
+TCGA-CN-4742-01A-02R-1514-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_245
+TCGA-CV-7429-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_246
+TCGA-UF-A7JC-01A-21R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_247
+TCGA-MT-A67F-01A-11R-A30B-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_248
+TCGA-F7-8489-01A-31R-2403-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_249
+TCGA-CN-5370-01A-01R-2016-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_250
+TCGA-CN-6018-01A-11R-1686-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_251
+TCGA-D6-A4Z9-01A-11R-A24Z-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_252
+TCGA-CV-7102-01A-11R-2016-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_253
+TCGA-CQ-6227-01A-11R-1915-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_254
+TCGA-CV-7411-01A-11R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_255
+TCGA-IQ-7632-01A-11R-2081-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_256
+TCGA-CQ-A4CB-01A-11R-A24Z-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_257
+TCGA-CQ-6218-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_258
+TCGA-P3-A6T7-01A-11R-A34R-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_259
+TCGA-MT-A51W-01A-21R-A266-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_260
+TCGA-4P-AA8J-01A-11R-A39I-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_261
+TCGA-CV-6436-01A-11R-1686-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_262
+TCGA-P3-A5QA-01A-11R-A28V-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_263
+TCGA-CV-7428-01A-11R-2132-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_264
+TCGA-CV-6956-01A-21R-2016-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_265
+TCGA-CN-6020-01A-11R-1686-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_266
+TCGA-CV-A45V-01A-21R-A24Z-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_267
+TCGA-CV-7097-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_268
+TCGA-HL-7533-01A-11R-2232-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_269
+TCGA-CV-A6K2-01A-11R-A31N-07,Tumor,"Mouth, NOS",Mouth_NOS,"Mouth, NOS",Lip,Primary Tumor,,tumor_270
+TCGA-BA-5151-01A-01R-1436-07,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Lip,Primary Tumor,,tumor_271
+TCGA-CV-6953-01A-11R-1915-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_272
+TCGA-CR-7395-01A-11R-2016-07,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Lip,Primary Tumor,,tumor_273
+TCGA-CX-7086-01A-11R-2081-07,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Primary Tumor,,tumor_274
+TCGA-DQ-5624-01A-01R-1873-07,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Lip,Primary Tumor,,tumor_275
+TCGA-UF-A71A-06A-11R-A39I-07,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Lip,Metastatic,,Metastatic

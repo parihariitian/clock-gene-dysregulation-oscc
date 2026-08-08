@@ -1,0 +1,75 @@
+barcode,Condition,Site_Label,Primary_Site_Group,tissue_or_organ_of_origin,primary_site,sample_type
+C3L-00977-02,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Other and ill-defined sites,Primary Tumor
+C3L-00977-06,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Other and ill-defined sites,Solid Tissue Normal
+C3L-00987-11,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3L-00994-04,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3L-00994-07,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3L-00995-12,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Other and ill-defined sites,Primary Tumor
+C3L-00995-06,Normal,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Other and ill-defined sites,Solid Tissue Normal
+C3L-00999-01,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3L-00999-06,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3L-01237-04,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3L-01237-06,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3L-03378-04,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Other and ill-defined sites,Primary Tumor
+C3L-03378-05,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Other and ill-defined sites,Solid Tissue Normal
+C3L-04025-03,Tumor,Cheek mucosa,Cheek_Mucosa,Cheek mucosa,Other and ill-defined sites,Primary Tumor
+C3L-04849-12,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-00299-02,Tumor,"Lip, NOS",Lip,"Lip, NOS",Other and ill-defined sites,Primary Tumor
+C3N-00498-05,Normal,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Other and ill-defined sites,Solid Tissue Normal
+C3N-00825-13,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-00846-02,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-00871-11,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Other and ill-defined sites,Primary Tumor
+C3N-01752-02,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-01754-14,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-01754-05,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-01758-13,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-01944-11,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-01944-04,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-01947-02,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-01947-05,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-01948-11,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-01948-04,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-02694-12,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-02695-12,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-02700-01,Tumor,"Lip, NOS",Lip,"Lip, NOS",Other and ill-defined sites,Primary Tumor
+C3N-02714-02,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-02714-06,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-02716-13,Tumor,"Lip, NOS",Lip,"Lip, NOS",Other and ill-defined sites,Primary Tumor
+C3N-02925-01,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-02925-03,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03008-11,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03013-11,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03015-01,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03015-02,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03027-01,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03027-03,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03028-01,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03028-04,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03042-14,Tumor,"Overlapping lesion of lip, oral cavity and pharynx",Other_and_ill_defined,"Overlapping lesion of lip, oral cavity and pharynx",Other and ill-defined sites,Primary Tumor
+C3N-03045-11,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03045-02,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03226-02,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03226-06,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03433-02,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03456-11,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03457-02,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03458-01,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03487-02,Tumor,"Gum, NOS",Gum,"Gum, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03487-06,Normal,"Gum, NOS",Gum,"Gum, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03619-12,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03619-06,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03620-12,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03620-06,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03664-11,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03782-01,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03783-11,Tumor,"Gum, NOS",Gum,"Gum, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03785-13,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03837-01,Tumor,"Lip, NOS",Lip,"Lip, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03837-03,Normal,"Lip, NOS",Lip,"Lip, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03889-02,Tumor,"Gum, NOS",Gum,"Gum, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03889-06,Normal,"Gum, NOS",Gum,"Gum, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03928-13,Tumor,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03928-06,Normal,"Tongue, NOS",Tongue,"Tongue, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-03933-13,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
+C3N-03933-06,Normal,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Solid Tissue Normal
+C3N-04279-01,Tumor,"Floor of mouth, NOS",Floor_of_Mouth,"Floor of mouth, NOS",Other and ill-defined sites,Primary Tumor
